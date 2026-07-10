@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie Brazzaville | Akieni</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Galerie de Brazzaville</h1>
+        <p>Photos & Moments capturés</p>
+    </header>
+
+    <!-- Filtres -->
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="ville">Ville</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="culture">Culture</button>
+    </div>
+
+    <div class="gallery" id="gallery">
+        <!-- Featured -->
+        <div class="gallery-item featured" data-category="ville">
+            <img src="./images/ville-1.jpg" alt="Vue aérienne de Brazzaville" loading="lazy">
+            <div class="overlay">
+                <h3>Brazzaville, Capitale Dynamique</h3>
+                <p>Vue panoramique du fleuve Congo</p>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="ville">
+            <img src="./images/ville-2.jpg" alt="Marché de Brazzaville" loading="lazy">
+            <div class="overlay">
+                <h3>Vue de la ville</h3>
+                <p>Quartier commercial</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="ville">
+            <img src="./images/ville-3.jpg" alt="Marché de Brazzaville" loading="lazy">
+            <div class="overlay">
+                <h3>Vie urbaine</h3>
+                <p>Animation, mouvement de masse</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="ville">
+            <img src="./images/ville-4.jpg" alt="Marché de Brazzaville" loading="lazy">
+            <div class="overlay">
+                <h3>Construction</h3>
+                <p>Travaux en cours</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="ville">
+            <img src="./images/ville-5.jpg" alt="Marché de Brazzaville" loading="lazy">
+            <div class="overlay">
+                <h3>Maison</h3>
+                <p>Logement urbain</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="ville">
+            <img src="./images/ville-6.jpg" alt="Marché de Brazzaville" loading="lazy">
+            <div class="overlay">
+                <h3>Maison</h3>
+                <p>Logement urbain</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="ville">
+            <img src="./images/ville-7.jpg" alt="Marché de Brazzaville" loading="lazy">
+            <div class="overlay">
+                <h3>Chantier</h3>
+                <p>Travaux en cours</p>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+            <img src="./images/paysage-1.jpg" alt="Fleuve Congo" loading="lazy">
+            <div class="overlay">
+                <h3>Paysage Verdoyant</h3>
+                <p>plaine</p>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+            <img src="./images/paysage-2.jpg" alt="Rue de Brazzaville" loading="lazy">
+            <div class="overlay">
+                <h3>Chutte d'eau</h3>
+                <p>Chutte d'eau dans la forêt</p>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="nature">
+            <img src="./images/paysage-3.jpg" alt="Paysage Congo" loading="lazy">
+            <div class="overlay">
+                <h3>Pont</h3>
+                <p>Pont sur les rivières</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="./images/paysage-4.jpg" alt="Paysage Congo" loading="lazy">
+            <div class="overlay">
+                <h3>Colline</h3>
+                <p>Colline environnante</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="./images/paysage-5.jpg" alt="Paysage Congo" loading="lazy">
+            <div class="overlay">
+                <h3>Paysage verdoyant</h3>
+                <p>Environnement de la forêt</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="./images/paysage-6.jpg" alt="Paysage Congo" loading="lazy">
+            <div class="overlay">
+                <h3>Plage</h3>
+                <p>Espace à la plage</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="./images/paysage-7.jpg" alt="Paysage Congo" loading="lazy">
+            <div class="overlay">
+                <h3>Paysage verdoyant</h3>
+                <p>Environnement de la forêt</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="./images/paysage-8.jpg" alt="Paysage Congo" loading="lazy">
+            <div class="overlay">
+                <h3>Gorille</h3>
+                <p>Gorille dans leur habitat naturel</p>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="culture">
+            <img src="/images/culture-1.jpg" alt="Événement culturel" loading="lazy">
+            <div class="overlay">
+                <h3>Pêche</h3>
+                <p>Pêche sauvage</p>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="culture">
+            <img src="/images/culture-3.jpg" alt="Architecture" loading="lazy">
+            <div class="overlay">
+                <h3>Masque </h3>
+                <p>Masque culturels</p>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="culture">
+            <img src="/images/culture-4.jpg" alt="Jeunesse congolaise" loading="lazy">
+            <div class="overlay">
+                <h3>Festival culturel</h3>
+                <p>Danse traditionnelle</p>
+            </div>
+            </div>
+        </div>
+
+
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination" id="pagination"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
